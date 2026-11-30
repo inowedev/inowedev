@@ -10,7 +10,6 @@
 
 <a href="https://www.instagram.com/nycolas.inowe/"><img src="https://img.shields.io/badge/Instagram-050505?style=for-the-badge&logo=instagram&logoColor=60a5fa"/></a>
 <a href="mailto:contato.nycolasinowe@gmail.com"><img src="https://img.shields.io/badge/Email-050505?style=for-the-badge&logo=gmail&logoColor=60a5fa"/></a>
-<a href="https://www.youtube.com/@primestudiogg"><img src="https://img.shields.io/badge/Portfólio-050505?style=for-the-badge&logo=youtube&logoColor=60a5fa"/></a>
 
 </div>
 
