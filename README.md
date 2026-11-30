@@ -34,24 +34,24 @@ Sou apaixonado por tecnologia e criação: gosto de pegar uma ideia e transform�
   <tr>
     <td width="33%" valign="top">
       <h3>Privyl</h3>
-      <p>Camada de privacidade <b>open source</b> para IA. Detecta dados pessoais (CPF, CNPJ, chave Pix, telefone e mais), troca por marcadores como <code>[CPF_1]</code> antes do texto chegar ao modelo e restaura os valores reais na resposta — tudo localmente, sem chamadas de rede.</p>
+      <p>Camada de privacidade <b>open source</b> para IA. Detecta dados pessoais (CPF, CNPJ, chave Pix, telefone e mais), troca por marcadores como <code>[CPF_1]</code> antes do texto chegar ao modelo e restaura os valores reais na resposta tudo localmente, sem chamadas de rede.</p>
       <p>Funciona com Claude, ChatGPT, Gemini, Llama, Ollama e outros, em Node.js, Bun, Deno, Edge e navegador.</p>
       <p><img src="https://img.shields.io/badge/TypeScript-2563eb?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/licença-MIT-050505?style=flat-square"/></p>
-      <a href="https://privyl.vercel.app/pt"><b>🔗 Acessar site</b></a>
+      <a href="https://privyl.vercel.app/pt"><b>Acessar site</b></a>
     </td>
     <td width="33%" valign="top">
       <h3>Orbit Studio</h3>
       <p>Estúdio de desenvolvimento que <b>coloca projetos em órbita</b>: sites e apps sob medida, sistemas para FiveM (vRP, Creative, ESX, QBCore) com interfaces em React, e bots/plugins para Discord.</p>
       <p>Além de construir, também hospeda e mantém os projetos, para o cliente focar na comunidade dele.</p>
       <p><img src="https://img.shields.io/badge/TypeScript-2563eb?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/React-050505?style=flat-square&logo=react&logoColor=60a5fa"/> <img src="https://img.shields.io/badge/Discord-2563eb?style=flat-square&logo=discord&logoColor=white"/></p>
-      <a href="https://orbitstudio.shardweb.app"><b>🔗 Acessar site</b></a>
+      <a href="https://orbitstudio.shardweb.app"><b>Acessar site</b></a>
     </td>
     <td width="33%" valign="top">
       <h3>Infinity Street</h3>
-      <p>Marca brasileira de <b>streetwear</b> — <i>Built Different</i>. Sou cofundador e responsável pelo lado digital: loja online, identidade visual e design.</p>
+      <p>Marca brasileira de <b>streetwear</b> <i>Built Different</i>. Sou fundador e responsável pelo lado digital: loja online, identidade visual e design.</p>
       <p>Loja própria com pagamento via Pix, envio para todo o Brasil e foco em uma experiência rápida no celular.</p>
       <p><img src="https://img.shields.io/badge/E--commerce-050505?style=flat-square&logo=shopify&logoColor=60a5fa"/> <img src="https://img.shields.io/badge/Design-2563eb?style=flat-square&logo=figma&logoColor=white"/></p>
-      <a href="https://infinitystreet.com.br/"><b>🔗 Acessar loja</b></a>
+      <a href="https://infinitystreet.com.br/"><b>Acessar loja</b></a>
     </td>
   </tr>
 </table>
@@ -68,7 +68,7 @@ Sou apaixonado por tecnologia e criação: gosto de pegar uma ideia e transform�
 
 ---
 
-## 📊 Estatísticas
+## Estatísticas
 
 <div align="center">
 
