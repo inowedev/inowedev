@@ -21,7 +21,7 @@ Me chamo **Nycolas Yuji Inowe**, tenho 16 anos e sou de São Paulo, Brasil. Estu
 
 Sou apaixonado por tecnologia e criação: gosto de pegar uma ideia e transformá-la em algo real, que as pessoas possam usar. Hoje divido meu tempo entre os estudos e meus **projetos próprios**, onde junto desenvolvimento, criatividade e design para entregar experiências cada vez melhores.
 
-- Construindo uma camada de privacidade open source para IA — o **Privyl**
+- Construindo uma camada de privacidade open source para IA o **Privyl**
 - Desenvolvendo sites, sistemas e bots no **Orbit Studio**
 - Cuidando do digital da **Infinity Street**, marca de streetwear
 - Sempre aprendendo algo novo
